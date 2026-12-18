@@ -1,3 +1,5 @@
+> **This repository has moved into the flotilla monorepo, as `porthole/` in [flotilla-org/flotilla](https://github.com/flotilla-org/flotilla/tree/main/porthole).** Open pull requests there; pushes here are refused. Issues stay here for now.
+
 # porthole
 
 OS-level presentation substrate for agents: launch apps and artifacts, drive them, capture them, and show them to the user — through a typed HTTP-over-UDS API.
